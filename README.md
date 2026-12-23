@@ -60,6 +60,6 @@ Without a key he still walks around, plays, runs the networking quiz and follows
 
 ## Credits
 
-Idea, design direction and testing by [Abhav Singh](https://github.com/AbhavSingh-Shailesh). Code written together with Claude, Anthropic's AI.
+Idea, design direction, testing and written code by [Abhav Singh](https://github.com/AbhavSingh-Shailesh). 
 
 [MIT License](LICENSE)
