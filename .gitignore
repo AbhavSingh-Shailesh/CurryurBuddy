@@ -1,0 +1,10 @@
+# Built on your own machine
+*.exe
+build-log*.txt
+
+# Yours, never share these: settings (with your locked API key), notes, progress and log
+curry-*.json
+curry-*.json.bak
+curry-*.json.tmp
+curry-*.txt
+curry-mic.raw
