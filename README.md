@@ -2,6 +2,10 @@
 
 A pixel robot who lives on your Windows screen. He walks on top of your windows, listens for "Hey Curry", opens your apps and quizzes you on your notes.
 
+[![Curry floating in, opening Calculator, explaining an error, playing fetch and doing tricks](docs/demo.gif)](docs/curry-demo.mp4)
+
+**[Watch the full demo](docs/curry-demo.mp4)** (58 seconds, no sound)
+
 ![Curry's moves](docs/moves.gif)
 
 He is one C# program of about 350 KB with no installer and no packages. It is built with the compiler that already comes with Windows.
